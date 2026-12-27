@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jekyll 本地预览环境搭建与自动刷新验证测试报告</title>
+<style>
+  :root{
+    --bg:#f4f6f9; --paper:#ffffff; --ink:#1f2937; --sub:#6b7280;
+    --line:#e5e7eb; --accent:#2563eb; --accent-soft:#eff6ff;
+    --ok:#15803d; --ok-bg:#dcfce7; --warn:#b45309; --warn-bg:#fef3c7;
+    --code-bg:#f3f4f6; --th:#f9fafb;
+  }
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);
+    font-family:-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;
+    font-size:14px;line-height:1.7}
+  .wrap{max-width:980px;margin:32px auto;padding:0 20px}
+  .paper{background:var(--paper);border:1px solid var(--line);border-radius:12px;
+    padding:36px 40px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+  h1{font-size:24px;font-weight:600;margin:0 0 6px}
+  h2{font-size:17px;font-weight:600;margin:32px 0 12px;padding-left:10px;
+    border-left:3px solid var(--accent)}
+  h3{font-size:14px;font-weight:600;margin:18px 0 8px}
+  .meta{color:var(--sub);font-size:13px;margin-bottom:22px}
+  .meta span{margin-right:18px}
+  .badge{display:inline-block;padding:2px 9px;border-radius:999px;font-size:12px;font-weight:600}
+  .badge.ok{color:var(--ok);background:var(--ok-bg)}
+  .badge.warn{color:var(--warn);background:var(--warn-bg)}
+  table{width:100%;border-collapse:collapse;margin:10px 0 16px;font-size:13px}
+  th,td{border:1px solid var(--line);padding:8px 11px;text-align:left;vertical-align:top}
+  th{background:var(--th);font-weight:600;color:#374151}
+  tr:nth-child(even) td{background:#fcfcfd}
+  code{font-family:ui-monospace,SFMono-Regular,Consolas,monospace;font-size:12.5px;
+    background:var(--code-bg);padding:1px 5px;border-radius:4px;color:#111827}
+  pre{background:#1e293b;color:#e2e8f0;padding:14px 16px;border-radius:8px;
+    overflow-x:auto;font-size:12.5px;line-height:1.6;margin:10px 0}
+  pre code{background:none;color:inherit;padding:0}
+  ul,ol{margin:8px 0 12px;padding-left:22px}
+  li{margin:5px 0}
+  .note{background:var(--accent-soft);border:1px solid #bfdbfe;border-radius:8px;
+    padding:12px 15px;margin:14px 0;font-size:13px}
+  .kpi{display:flex;gap:14px;flex-wrap:wrap;margin:18px 0 4px}
+  .kpi div{flex:1;min-width:150px;background:var(--th);border:1px solid var(--line);
+    border-radius:8px;padding:12px 15px}
+  .kpi .n{font-size:20px;font-weight:600;color:var(--ok)}
+  .kpi .l{font-size:12px;color:var(--sub)}
+  .foot{margin-top:30px;padding-top:14px;border-top:1px solid var(--line);
+    color:var(--sub);font-size:12px}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="paper">
+
+  <h1>Jekyll 本地预览环境搭建与自动刷新验证测试报告</h1>
+  <div class="meta">
+    <span>测试日期：2026-12-27</span>
+    <span>工程：allenli007.github.io（fork 自 qiubaiying/qiubaiying.github.io）</span>
+    <span>结论：<span class="badge ok">全部通过</span></span>
+  </div>
+
+  <div class="kpi">
+    <div><div class="n">10 / 10</div><div class="l">测试项通过</div></div>
+    <div><div class="n">0.14 s</div><div class="l">新增文章自动重建耗时</div></div>
+    <div><div class="n">HTTP 200</div><div class="l">本地预览与文章访问</div></div>
+    <div><div class="n">35729</div><div class="l">LiveReload 监听端口</div></div>
+  </div>
+
+  <h2>一、测试目的与背景</h2>
+  <p>目标工程是一个通过 <code>https://allenli007.github.io/</code> 直接访问的 GitHub Pages 用户站点。本次工作分三步：分析其发布原理、在本机搭建可本地预览的 Jekyll 环境、并启用文件保存后自动重建与浏览器自动刷新（LiveReload），最后以新建一篇博客文章做端到端验证。</p>
+
+  <h2>二、测试环境</h2>
+  <table>
+    <tr><th style="width:22%">项目</th><th>配置</th></tr>
+    <tr><td>操作系统 / Shell</td><td>Windows（管理员账户）/ Git Bash</td></tr>
+    <tr><td>Ruby</td><td>3.3.10 便携版（x64-mingw-ucrt），位于 <code>C:/Users/Administrator/.jekyll-setup/rubyinstaller-3.3.10-1-x64</code>，未改动系统环境</td></tr>
+    <tr><td>Jekyll</td><td>3.10.0（匹配 GitHub Pages 的 Jekyll 3 语法）</td></tr>
+    <tr><td>MSYS2</td><td>base 包 <code>msys2-base-x86_64-20241208</code>，位于 <code>C:/Users/Administrator/.jekyll-setup/msys64</code>，pacman 清华镜像</td></tr>
+    <tr><td>编译工具链</td><td>ucrt64 gcc / make 等（<code>ridk install 3</code>）</td></tr>
+    <tr><td>关键 gem</td><td>jekyll 3.10.0、jekyll-paginate 1.1.0、kramdown-parser-gfm 1.1.0、nokogiri 1.20.0（预编译）、eventmachine 1.2.7、http_parser.rb 0.8.1、wdm 0.2.0</td></tr>
+    <tr><td>预览地址</td><td><code>http://127.0.0.1:4000/</code>（LiveReload <code>35729</code>）</td></tr>
+  </table>
+
+  <h2>三、测试项与结果</h2>
+  <table>
+    <tr><th style="width:5%">#</th><th style="width:24%">测试项</th><th style="width:42%">方法 / 预期</th><th style="width:23%">实际结果</th><th style="width:6%">结论</th></tr>
+    <tr><td>1</td><td>仓库克隆</td><td>clone 公开仓库到工作区，无需认证</td><td>105 个文件，master 跟踪 origin/master，HEAD <code>0dce0a2</code>，工作区干净</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>2</td><td>Pages 原理分析</td><td>核对仓库命名、配置与线上响应头</td><td><code>&lt;用户名&gt;.github.io</code> 触发 Pages，GitHub 内置 Jekyll 构建，Fastly CDN + HTTPS；线上 Last-Modified 与 HEAD 提交时间吻合</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>3</td><td>本地构建 jekyll build</td><td>生成 <code>_site/</code> 静态站点</td><td>成功，约 1.2 s；有模板遗留的 Liquid 警告，不影响生成</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>4</td><td>基础预览（--no-watch）</td><td>启动服务访问首页</td><td>HTTP 200，14469 bytes，标题「洋葱小站 | Onionhead Blog」</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>5</td><td>MSYS2 与工具链安装</td><td><code>ridk version</code> 识别 MSYS2 与 gcc</td><td>识别 msys64 路径、gcc 16.2.0，编译工具链安装成功</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>6</td><td>原生扩展编译加载</td><td>编译 eventmachine / http_parser.rb / wdm 并 <code>require</code></td><td>全部编译成功，<code>require "eventmachine"</code>（1.2.7）、<code>require "http_parser.rb"</code> 正常</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>7</td><td>自动刷新服务</td><td><code>jekyll serve --watch --livereload</code></td><td>Auto-regeneration: enabled；LiveReload: 35729；wdm 高效监听生效（无轮询提示）</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>8</td><td>新建文章自动重建</td><td>新增 <code>_posts/2026-12-27-Jekyll自动刷新测试.md</code>，无需重启</td><td>日志 <code>Regenerating: 1 file(s) changed ... done in 0.14s</code></td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>9</td><td>文章页面与列表</td><td>访问 pretty permalink 并检查首页列表</td><td><code>/2026/12/27/Jekyll自动刷新测试/</code> → HTTP 200（20045 bytes），首页出现新文章标题</td><td><span class="badge ok">通过</span></td></tr>
+    <tr><td>10</td><td>Markdown 渲染</td><td>检查代码块高亮、列表、表格、引用</td><td>kramdown(GFM) + rouge 正常渲染</td><td><span class="badge ok">通过</span></td></tr>
+  </table>
+
+  <h2>四、关键问题与解决方案</h2>
+  <ol>
+    <li><b>便携版 Ruby 缺 MSYS2 导致原生 gem 无法编译</b>：RubyInstaller 的 <code>devkit.rb</code> 强制探测 MSYS2。初期以占位 gemspec 临时绕过，随后安装 MSYS2 并真正编译 eventmachine、http_parser.rb、wdm，问题彻底解决。</li>
+    <li><b>MSYS2 安装器静默安装失败</b>：NSIS 安装器的 <code>/S /D=</code> 在本机反复弹窗并残留进程占用锁文件。改用官方 <code>msys2-base-*.tar.xz</code> 直接解压到 Ruby 同级的 <code>msys64</code> 目录，被 RubyInstaller 自动识别，稳定可靠。</li>
+    <li><b>pacman 官方源 404 / 超时</b>：base 包数据库较旧（如 gcc-14.2.0-2 已过期）。切换清华镜像并纠正路径格式（msys 源带 <code>$arch</code>，mingw 各源不带），执行 <code>pacman -Syu</code> 后 <code>ridk install 3</code> 成功。</li>
+    <li><b>Git Bash 下 PATH 路径格式</b>：需使用 <code>/c/...</code> POSIX 格式，否则 <code>jekyll</code> 命令找不到。</li>
+    <li><b>Jekyll 3 参数差异</b>：3.10 无 <code>--no-livereload</code> 开关（默认关闭），改为 <code>jekyll serve --watch --livereload</code> 启用自动刷新。</li>
+  </ol>
+
+  <h2>五、验证证据</h2>
+  <h3>自动刷新触发日志</h3>
+  <pre><code>Configuration file: G:/workbuddy_project/allenli007_github_io/_config.yml
+      Generating... done in 1.581 seconds.
+ Auto-regeneration: enabled for 'G:/workbuddy_project/allenli007_github_io'
+LiveReload address: http://127.0.0.1:35729
+    Server address: http://127.0.0.1:4000/
+
+Regenerating: 1 file(s) changed at 2026-12-27 18:08:59
+              _posts/2026-12-27-Jekyll自动刷新测试.md
+              ...done in 0.1427516 seconds.</code></pre>
+  <h3>HTTP 与生成文件核验</h3>
+  <pre><code>_site/2026/12/27/Jekyll自动刷新测试/index.html   19845 bytes
+GET http://127.0.0.1:4000/2026/12/27/Jekyll%E8%87%AA%E5%8A%A8%E5%88%B7%E6%96%B0%E6%B5%8B%E8%AF%95/
+    -> HTTP 200 | 20045 bytes
+GET http://127.0.0.1:4000/  -> HTTP 200，首页含「Jekyll 本地自动刷新测试」
+页面注入 livereload.js?snipver=1&amp;port=35729</code></pre>
+
+  <h2>六、结论与后续使用</h2>
+  <p>本地 Jekyll 预览环境已完整可用，<b>保存源文件即自动重建并刷新浏览器</b>，与线上 GitHub Pages 的 Jekyll 3 构建行为一致。以后在 Git Bash 中启动：</p>
+  <pre><code>export PATH="/c/Users/Administrator/.jekyll-setup/rubyinstaller-3.3.10-1-x64/bin:/c/Users/Administrator/.jekyll-setup/msys64/ucrt64/bin:/c/Users/Administrator/.jekyll-setup/msys64/usr/bin:$PATH"
+export MSYSTEM=UCRT64
+cd "G:/workbuddy_project/allenli007_github_io"
+jekyll serve --host 127.0.0.1 --port 4000 --watch --livereload</code></pre>
+  <div class="note">
+    <b>遗留说明：</b>
+    <ul>
+      <li><code>_config.yml</code> 的 <code>gems</code> 选项在新版 Jekyll 已提示改用 <code>plugins</code>；<code>_layouts/page.html</code>、<code>post.html</code> 有模板自带的 Liquid 警告（线上同样存在），均不影响构建，本次未改动源码。</li>
+      <li>测试文章 <code>_posts/2026-12-27-Jekyll自动刷新测试.md</code> 仅用于验证，未提交 git；测试完成后可删除，自动刷新会同步移除生成页面。</li>
+    </ul>
+  </div>
+
+  <div class="foot">报告依据本次实际执行日志与 HTTP 核验结果整理 · 2026-12-27</div>
+
+</div>
+</div>
+</body>
+</html>
