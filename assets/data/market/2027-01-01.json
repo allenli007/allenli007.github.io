@@ -1,6 +1,6 @@
 {
   "report_date": "2027-01-01",
-  "generated_at": "2027-01-01 10:51:17",
+  "generated_at": "2027-01-01 12:08:54",
   "timezone": "Asia/Shanghai",
   "caliber": {
     "time_alignment": "各市场按最近一个已完成交易日对齐，不混用 T / T-1",
@@ -201,7 +201,7 @@
       "data_date": "2026-12-31",
       "symbol_count": 5,
       "state": "震荡",
-      "avg_change_pct": -0.25,
+      "avg_change_pct": -0.19,
       "up": 1,
       "down": 4,
       "flat": 0,
@@ -228,34 +228,34 @@
           "vol_ratio": 0.66
         },
         {
+          "symbol": "00005",
+          "close": 898.4263,
+          "change_pct": -0.42,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
+        },
+        {
           "symbol": "00700",
           "close": 2031.93,
           "change_pct": -0.54,
           "volume": 11393768.0,
           "vol_ratio": 0.63
-        },
-        {
-          "symbol": "00005",
-          "close": 122.3,
-          "change_pct": -0.73,
-          "volume": 7404014.0,
-          "vol_ratio": 0.58
         }
       ],
       "top_losers": [
         {
-          "symbol": "00005",
-          "close": 122.3,
-          "change_pct": -0.73,
-          "volume": 7404014.0,
-          "vol_ratio": 0.58
-        },
-        {
           "symbol": "00700",
           "close": 2031.93,
           "change_pct": -0.54,
           "volume": 11393768.0,
           "vol_ratio": 0.63
+        },
+        {
+          "symbol": "00005",
+          "close": 898.4263,
+          "change_pct": -0.42,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
         },
         {
           "symbol": "09988",
@@ -296,36 +296,36 @@
           "symbol": "TSLA",
           "close": 389.99,
           "change_pct": 0.63,
-          "volume": 24006021.0,
-          "vol_ratio": 0.77
+          "volume": 24273684.0,
+          "vol_ratio": 0.78
         },
         {
           "symbol": "AAPL",
           "close": 337.33,
           "change_pct": -0.78,
-          "volume": 26198853.0,
+          "volume": 26294549.0,
           "vol_ratio": 0.65
         },
         {
           "symbol": "SPY",
           "close": 723.41,
           "change_pct": -0.85,
-          "volume": 58792244.0,
-          "vol_ratio": 1.12
+          "volume": 65499483.0,
+          "vol_ratio": 1.24
         },
         {
           "symbol": "MSFT",
           "close": 457.31,
           "change_pct": -1.05,
-          "volume": 14269801.0,
-          "vol_ratio": 0.59
+          "volume": 14588033.0,
+          "vol_ratio": 0.6
         },
         {
           "symbol": "QQQ",
           "close": 662.52,
           "change_pct": -1.06,
-          "volume": 33793992.0,
-          "vol_ratio": 0.82
+          "volume": 34308291.0,
+          "vol_ratio": 0.83
         }
       ],
       "top_losers": [
@@ -333,35 +333,35 @@
           "symbol": "NVDA",
           "close": 134.85,
           "change_pct": -1.33,
-          "volume": 139552062.0,
+          "volume": 141320351.0,
           "vol_ratio": 0.57
         },
         {
           "symbol": "QQQ",
           "close": 662.52,
           "change_pct": -1.06,
-          "volume": 33793992.0,
-          "vol_ratio": 0.82
+          "volume": 34308291.0,
+          "vol_ratio": 0.83
         },
         {
           "symbol": "MSFT",
           "close": 457.31,
           "change_pct": -1.05,
-          "volume": 14269801.0,
-          "vol_ratio": 0.59
+          "volume": 14588033.0,
+          "vol_ratio": 0.6
         },
         {
           "symbol": "SPY",
           "close": 723.41,
           "change_pct": -0.85,
-          "volume": 58792244.0,
-          "vol_ratio": 1.12
+          "volume": 65499483.0,
+          "vol_ratio": 1.24
         },
         {
           "symbol": "AAPL",
           "close": 337.33,
           "change_pct": -0.78,
-          "volume": 26198853.0,
+          "volume": 26294549.0,
           "vol_ratio": 0.65
         }
       ],
