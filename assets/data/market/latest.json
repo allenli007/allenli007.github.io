@@ -1,6 +1,6 @@
 {
   "report_date": "2027-01-01",
-  "generated_at": "2027-01-01 10:45:03",
+  "generated_at": "2027-01-01 10:51:17",
   "timezone": "Asia/Shanghai",
   "caliber": {
     "time_alignment": "各市场按最近一个已完成交易日对齐，不混用 T / T-1",
@@ -201,7 +201,7 @@
       "data_date": "2026-12-31",
       "symbol_count": 5,
       "state": "震荡",
-      "avg_change_pct": -0.19,
+      "avg_change_pct": -0.25,
       "up": 1,
       "down": 4,
       "flat": 0,
@@ -228,34 +228,34 @@
           "vol_ratio": 0.66
         },
         {
-          "symbol": "00005",
-          "close": 898.4263,
-          "change_pct": -0.42,
-          "volume": 7404014.0,
-          "vol_ratio": 0.58
-        },
-        {
           "symbol": "00700",
           "close": 2031.93,
           "change_pct": -0.54,
           "volume": 11393768.0,
           "vol_ratio": 0.63
+        },
+        {
+          "symbol": "00005",
+          "close": 122.3,
+          "change_pct": -0.73,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
         }
       ],
       "top_losers": [
         {
+          "symbol": "00005",
+          "close": 122.3,
+          "change_pct": -0.73,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
+        },
+        {
           "symbol": "00700",
           "close": 2031.93,
           "change_pct": -0.54,
           "volume": 11393768.0,
           "vol_ratio": 0.63
-        },
-        {
-          "symbol": "00005",
-          "close": 898.4263,
-          "change_pct": -0.42,
-          "volume": 7404014.0,
-          "vol_ratio": 0.58
         },
         {
           "symbol": "09988",
