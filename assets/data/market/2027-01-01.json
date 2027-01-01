@@ -1,0 +1,457 @@
+{
+  "report_date": "2027-01-01",
+  "generated_at": "2027-01-01 10:45:03",
+  "timezone": "Asia/Shanghai",
+  "caliber": {
+    "time_alignment": "各市场按最近一个已完成交易日对齐，不混用 T / T-1",
+    "crypto_day_cut": "UTC 0 点切日",
+    "price_adjust": "A股/港股前复权，美股 Tiingo 复权，期货主力连续，加密币现货 USDT"
+  },
+  "markets": {
+    "cn_a": {
+      "label": "A股",
+      "available": true,
+      "data_date": "2026-12-31",
+      "symbol_count": 5,
+      "state": "震荡",
+      "avg_change_pct": -0.1,
+      "up": 2,
+      "down": 2,
+      "flat": 1,
+      "top_gainers": [
+        {
+          "symbol": "601318",
+          "close": 56.66,
+          "change_pct": 0.78,
+          "volume": 64083942.0,
+          "vol_ratio": 1.32
+        },
+        {
+          "symbol": "000858",
+          "close": 77.31,
+          "change_pct": 0.69,
+          "volume": 19412472.0,
+          "vol_ratio": 0.73
+        },
+        {
+          "symbol": "600519",
+          "close": 1568.0,
+          "change_pct": 0.0,
+          "volume": 2882499.0,
+          "vol_ratio": 0.87
+        },
+        {
+          "symbol": "300750",
+          "close": 214.77,
+          "change_pct": -0.5,
+          "volume": 42873181.0,
+          "vol_ratio": 1.11
+        },
+        {
+          "symbol": "000001",
+          "close": 12.14,
+          "change_pct": -1.46,
+          "volume": 140657732.0,
+          "vol_ratio": 1.08
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "000001",
+          "close": 12.14,
+          "change_pct": -1.46,
+          "volume": 140657732.0,
+          "vol_ratio": 1.08
+        },
+        {
+          "symbol": "300750",
+          "close": 214.77,
+          "change_pct": -0.5,
+          "volume": 42873181.0,
+          "vol_ratio": 1.11
+        },
+        {
+          "symbol": "600519",
+          "close": 1568.0,
+          "change_pct": 0.0,
+          "volume": 2882499.0,
+          "vol_ratio": 0.87
+        },
+        {
+          "symbol": "000858",
+          "close": 77.31,
+          "change_pct": 0.69,
+          "volume": 19412472.0,
+          "vol_ratio": 0.73
+        },
+        {
+          "symbol": "601318",
+          "close": 56.66,
+          "change_pct": 0.78,
+          "volume": 64083942.0,
+          "vol_ratio": 1.32
+        }
+      ],
+      "anomalies": []
+    },
+    "cn_futures": {
+      "label": "国内期货",
+      "available": true,
+      "data_date": "2026-12-31",
+      "symbol_count": 5,
+      "state": "偏强",
+      "avg_change_pct": 3.67,
+      "up": 5,
+      "down": 0,
+      "flat": 0,
+      "top_gainers": [
+        {
+          "symbol": "CU",
+          "close": 98950.0,
+          "change_pct": 7.93,
+          "volume": 367717.0,
+          "vol_ratio": 2.61
+        },
+        {
+          "symbol": "TA",
+          "close": 6248.0,
+          "change_pct": 6.58,
+          "volume": 1398719.0,
+          "vol_ratio": 1.65
+        },
+        {
+          "symbol": "MA",
+          "close": 3218.0,
+          "change_pct": 3.51,
+          "volume": 2660957.0,
+          "vol_ratio": 1.25
+        },
+        {
+          "symbol": "AU",
+          "close": 769.8,
+          "change_pct": 0.28,
+          "volume": 270743.0,
+          "vol_ratio": 0.95
+        },
+        {
+          "symbol": "RB",
+          "close": 2946.0,
+          "change_pct": 0.07,
+          "volume": 743251.0,
+          "vol_ratio": 1.05
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "RB",
+          "close": 2946.0,
+          "change_pct": 0.07,
+          "volume": 743251.0,
+          "vol_ratio": 1.05
+        },
+        {
+          "symbol": "AU",
+          "close": 769.8,
+          "change_pct": 0.28,
+          "volume": 270743.0,
+          "vol_ratio": 0.95
+        },
+        {
+          "symbol": "MA",
+          "close": 3218.0,
+          "change_pct": 3.51,
+          "volume": 2660957.0,
+          "vol_ratio": 1.25
+        },
+        {
+          "symbol": "TA",
+          "close": 6248.0,
+          "change_pct": 6.58,
+          "volume": 1398719.0,
+          "vol_ratio": 1.65
+        },
+        {
+          "symbol": "CU",
+          "close": 98950.0,
+          "change_pct": 7.93,
+          "volume": 367717.0,
+          "vol_ratio": 2.61
+        }
+      ],
+      "anomalies": [
+        {
+          "symbol": "CU",
+          "close": 98950.0,
+          "change_pct": 7.93,
+          "volume": 367717.0,
+          "vol_ratio": 2.61
+        },
+        {
+          "symbol": "TA",
+          "close": 6248.0,
+          "change_pct": 6.58,
+          "volume": 1398719.0,
+          "vol_ratio": 1.65
+        }
+      ]
+    },
+    "hk": {
+      "label": "港股",
+      "available": true,
+      "data_date": "2026-12-31",
+      "symbol_count": 5,
+      "state": "震荡",
+      "avg_change_pct": -0.19,
+      "up": 1,
+      "down": 4,
+      "flat": 0,
+      "top_gainers": [
+        {
+          "symbol": "03690",
+          "close": 70.05,
+          "change_pct": 0.43,
+          "volume": 20270000.0,
+          "vol_ratio": 0.66
+        },
+        {
+          "symbol": "00941",
+          "close": 156.0053,
+          "change_pct": -0.19,
+          "volume": 8112171.0,
+          "vol_ratio": 0.62
+        },
+        {
+          "symbol": "09988",
+          "close": 86.9754,
+          "change_pct": -0.23,
+          "volume": 34018517.0,
+          "vol_ratio": 0.66
+        },
+        {
+          "symbol": "00005",
+          "close": 898.4263,
+          "change_pct": -0.42,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
+        },
+        {
+          "symbol": "00700",
+          "close": 2031.93,
+          "change_pct": -0.54,
+          "volume": 11393768.0,
+          "vol_ratio": 0.63
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "00700",
+          "close": 2031.93,
+          "change_pct": -0.54,
+          "volume": 11393768.0,
+          "vol_ratio": 0.63
+        },
+        {
+          "symbol": "00005",
+          "close": 898.4263,
+          "change_pct": -0.42,
+          "volume": 7404014.0,
+          "vol_ratio": 0.58
+        },
+        {
+          "symbol": "09988",
+          "close": 86.9754,
+          "change_pct": -0.23,
+          "volume": 34018517.0,
+          "vol_ratio": 0.66
+        },
+        {
+          "symbol": "00941",
+          "close": 156.0053,
+          "change_pct": -0.19,
+          "volume": 8112171.0,
+          "vol_ratio": 0.62
+        },
+        {
+          "symbol": "03690",
+          "close": 70.05,
+          "change_pct": 0.43,
+          "volume": 20270000.0,
+          "vol_ratio": 0.66
+        }
+      ],
+      "anomalies": []
+    },
+    "us": {
+      "label": "美股",
+      "available": true,
+      "data_date": "2026-12-31",
+      "symbol_count": 6,
+      "state": "震荡",
+      "avg_change_pct": -0.74,
+      "up": 1,
+      "down": 5,
+      "flat": 0,
+      "top_gainers": [
+        {
+          "symbol": "TSLA",
+          "close": 389.99,
+          "change_pct": 0.63,
+          "volume": 24006021.0,
+          "vol_ratio": 0.77
+        },
+        {
+          "symbol": "AAPL",
+          "close": 337.33,
+          "change_pct": -0.78,
+          "volume": 26198853.0,
+          "vol_ratio": 0.65
+        },
+        {
+          "symbol": "SPY",
+          "close": 723.41,
+          "change_pct": -0.85,
+          "volume": 58792244.0,
+          "vol_ratio": 1.12
+        },
+        {
+          "symbol": "MSFT",
+          "close": 457.31,
+          "change_pct": -1.05,
+          "volume": 14269801.0,
+          "vol_ratio": 0.59
+        },
+        {
+          "symbol": "QQQ",
+          "close": 662.52,
+          "change_pct": -1.06,
+          "volume": 33793992.0,
+          "vol_ratio": 0.82
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "NVDA",
+          "close": 134.85,
+          "change_pct": -1.33,
+          "volume": 139552062.0,
+          "vol_ratio": 0.57
+        },
+        {
+          "symbol": "QQQ",
+          "close": 662.52,
+          "change_pct": -1.06,
+          "volume": 33793992.0,
+          "vol_ratio": 0.82
+        },
+        {
+          "symbol": "MSFT",
+          "close": 457.31,
+          "change_pct": -1.05,
+          "volume": 14269801.0,
+          "vol_ratio": 0.59
+        },
+        {
+          "symbol": "SPY",
+          "close": 723.41,
+          "change_pct": -0.85,
+          "volume": 58792244.0,
+          "vol_ratio": 1.12
+        },
+        {
+          "symbol": "AAPL",
+          "close": 337.33,
+          "change_pct": -0.78,
+          "volume": 26198853.0,
+          "vol_ratio": 0.65
+        }
+      ],
+      "anomalies": []
+    },
+    "crypto": {
+      "label": "加密币",
+      "available": true,
+      "data_date": "2026-12-31",
+      "symbol_count": 5,
+      "state": "震荡",
+      "avg_change_pct": -0.86,
+      "up": 1,
+      "down": 4,
+      "flat": 0,
+      "top_gainers": [
+        {
+          "symbol": "ETHUSDT",
+          "close": 1599.62,
+          "change_pct": 0.22,
+          "volume": 328953.33,
+          "vol_ratio": 1.06
+        },
+        {
+          "symbol": "BNBUSDT",
+          "close": 463.6,
+          "change_pct": -0.02,
+          "volume": 138208.07,
+          "vol_ratio": 1.43
+        },
+        {
+          "symbol": "SOLUSDT",
+          "close": 59.81,
+          "change_pct": -0.98,
+          "volume": 3882415.38,
+          "vol_ratio": 1.44
+        },
+        {
+          "symbol": "BTCUSDT",
+          "close": 49382.95,
+          "change_pct": -1.23,
+          "volume": 27404.59,
+          "vol_ratio": 1.17
+        },
+        {
+          "symbol": "XRPUSDT",
+          "close": 0.7398,
+          "change_pct": -2.29,
+          "volume": 125718009.3,
+          "vol_ratio": 1.29
+        }
+      ],
+      "top_losers": [
+        {
+          "symbol": "XRPUSDT",
+          "close": 0.7398,
+          "change_pct": -2.29,
+          "volume": 125718009.3,
+          "vol_ratio": 1.29
+        },
+        {
+          "symbol": "BTCUSDT",
+          "close": 49382.95,
+          "change_pct": -1.23,
+          "volume": 27404.59,
+          "vol_ratio": 1.17
+        },
+        {
+          "symbol": "SOLUSDT",
+          "close": 59.81,
+          "change_pct": -0.98,
+          "volume": 3882415.38,
+          "vol_ratio": 1.44
+        },
+        {
+          "symbol": "BNBUSDT",
+          "close": 463.6,
+          "change_pct": -0.02,
+          "volume": 138208.07,
+          "vol_ratio": 1.43
+        },
+        {
+          "symbol": "ETHUSDT",
+          "close": 1599.62,
+          "change_pct": 0.22,
+          "volume": 328953.33,
+          "vol_ratio": 1.06
+        }
+      ],
+      "anomalies": []
+    }
+  }
+}
