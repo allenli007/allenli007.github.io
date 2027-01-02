@@ -1,6 +1,6 @@
 {
-  "report_date": "2027-01-01",
-  "generated_at": "2027-01-01 12:10:27",
+  "report_date": "2027-01-02",
+  "generated_at": "2027-01-02 08:30:00",
   "timezone": "Asia/Shanghai",
   "caliber": {
     "time_alignment": "各市场按最近一个已完成交易日对齐，不混用 T / T-1",
@@ -370,85 +370,85 @@
     "crypto": {
       "label": "加密币",
       "available": true,
-      "data_date": "2026-12-31",
+      "data_date": "2027-01-01",
       "symbol_count": 5,
-      "state": "震荡",
-      "avg_change_pct": -0.86,
-      "up": 1,
-      "down": 4,
+      "state": "偏弱",
+      "avg_change_pct": -2.69,
+      "up": 0,
+      "down": 5,
       "flat": 0,
       "top_gainers": [
         {
-          "symbol": "ETHUSDT",
-          "close": 1599.62,
-          "change_pct": 0.22,
-          "volume": 328953.33,
-          "vol_ratio": 1.06
-        },
-        {
-          "symbol": "BNBUSDT",
-          "close": 463.6,
-          "change_pct": -0.02,
-          "volume": 138208.07,
-          "vol_ratio": 1.43
+          "symbol": "XRPUSDT",
+          "close": 0.7298,
+          "change_pct": -1.35,
+          "volume": 65452645.1,
+          "vol_ratio": 0.67
         },
         {
           "symbol": "SOLUSDT",
-          "close": 59.81,
-          "change_pct": -0.98,
-          "volume": 3882415.38,
-          "vol_ratio": 1.44
+          "close": 58.63,
+          "change_pct": -1.97,
+          "volume": 2007893.1,
+          "vol_ratio": 0.75
+        },
+        {
+          "symbol": "BNBUSDT",
+          "close": 449.7,
+          "change_pct": -3.0,
+          "volume": 92618.0,
+          "vol_ratio": 0.95
+        },
+        {
+          "symbol": "ETHUSDT",
+          "close": 1550.28,
+          "change_pct": -3.08,
+          "volume": 208050.57,
+          "vol_ratio": 0.66
         },
         {
           "symbol": "BTCUSDT",
-          "close": 49382.95,
-          "change_pct": -1.23,
-          "volume": 27404.59,
-          "vol_ratio": 1.17
-        },
-        {
-          "symbol": "XRPUSDT",
-          "close": 0.7398,
-          "change_pct": -2.29,
-          "volume": 125718009.3,
-          "vol_ratio": 1.29
+          "close": 47381.01,
+          "change_pct": -4.05,
+          "volume": 17102.49,
+          "vol_ratio": 0.73
         }
       ],
       "top_losers": [
         {
-          "symbol": "XRPUSDT",
-          "close": 0.7398,
-          "change_pct": -2.29,
-          "volume": 125718009.3,
-          "vol_ratio": 1.29
-        },
-        {
           "symbol": "BTCUSDT",
-          "close": 49382.95,
-          "change_pct": -1.23,
-          "volume": 27404.59,
-          "vol_ratio": 1.17
-        },
-        {
-          "symbol": "SOLUSDT",
-          "close": 59.81,
-          "change_pct": -0.98,
-          "volume": 3882415.38,
-          "vol_ratio": 1.44
-        },
-        {
-          "symbol": "BNBUSDT",
-          "close": 463.6,
-          "change_pct": -0.02,
-          "volume": 138208.07,
-          "vol_ratio": 1.43
+          "close": 47381.01,
+          "change_pct": -4.05,
+          "volume": 17102.49,
+          "vol_ratio": 0.73
         },
         {
           "symbol": "ETHUSDT",
-          "close": 1599.62,
-          "change_pct": 0.22,
-          "volume": 328953.33,
-          "vol_ratio": 1.06
+          "close": 1550.28,
+          "change_pct": -3.08,
+          "volume": 208050.57,
+          "vol_ratio": 0.66
+        },
+        {
+          "symbol": "BNBUSDT",
+          "close": 449.7,
+          "change_pct": -3.0,
+          "volume": 92618.0,
+          "vol_ratio": 0.95
+        },
+        {
+          "symbol": "SOLUSDT",
+          "close": 58.63,
+          "change_pct": -1.97,
+          "volume": 2007893.1,
+          "vol_ratio": 0.75
+        },
+        {
+          "symbol": "XRPUSDT",
+          "close": 0.7298,
+          "change_pct": -1.35,
+          "volume": 65452645.1,
+          "vol_ratio": 0.67
         }
       ],
       "anomalies": []
